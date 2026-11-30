@@ -1,0 +1,1 @@
+# django-full-project0001
